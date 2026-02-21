@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Atom</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <div class="hero">
+
+        <div class="navbar">
+    <div class="logo">
+        <img src=logo.png alt="logo">
+        </div>
+
+    <div class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+        <div class="content">
+            <h1 class="title-red">ATOM</h1>
+            <h1>Led Light</h1>
+
+            <p>
+                Atom LED Light offers high-quality motorcycle LED lights and reliable motor parts designed to improve performance, visibility, and style for every rider.
+            </p>
+
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+
+    </div>
+    <script>
+const hamburger = document.querySelector('.hamburger');
+const navList = document.querySelector('.nav-list');
+
+hamburger.addEventListener('click', () => {
+  navList.classList.toggle('active');
+});
+</script>
+<div id="footer"></div>
+
+<script>
+  fetch("footer.html")
+    .then(res => res.text())
+    .then(data => document.getElementById("footer").innerHTML = data);
+</script>
+
+</body>
+</html>
